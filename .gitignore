@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+test-results/
+report.html
+assets/
+.idea/
+.vscode/

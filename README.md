@@ -10,8 +10,14 @@ Req02: As a User I want to be able to add a product to the cart
 Req03: As a User I want to be able to remove a product from the cart
 Req04: As a User I want to be able to complete an order
 
+## Frontend Automation
+
+The frontend E2E suite, coverage, execution commands, and known defects are documented in [frontend/README.md](frontend/README.md).
+
 BACKEND - Automate the following scenario with the number of tests you see fit:
 API: https://pokeapi.co/
+
+The backend tests, coverage, and run instructions are documented in [backend/README.md](backend/README.md).
 
 Scenario: 
 Pikachu has two abilities.

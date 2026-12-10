@@ -1,0 +1,20 @@
+{
+  "name": "qa-automation-eval-frontend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bddgen": "bddgen",
+    "pretest": "bddgen",
+    "test": "playwright test",
+    "test:feature": "playwright test --grep",
+    "test:headed": "playwright test --headed",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "22.15.30",
+    "pdfjs-dist": "4.10.38",
+    "playwright-bdd": "8.5.0",
+    "typescript": "5.9.3"
+  }
+}

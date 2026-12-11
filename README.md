@@ -49,12 +49,12 @@ python -m playwright install chromium
 ## Run
 
 ```bash
-pytest                       # everything
-pytest -m requirements       # only what the assignment asks for (Req01-04 + PokeAPI)
-pytest -m api                # only the API tests
-pytest -m regression         # only the extra regression suite
-pytest --headed --slowmo 500 # watch the browser
-pytest --html=report.html --self-contained-html   # HTML report
+pytest                       
+pytest -m requirements       
+pytest -m api                
+pytest -m regression         
+pytest --headed --slowmo 500 
+pytest --html=report.html --self-contained-html   
 ```
 
 Expected result: all tests pass, and the known saucedemo defects are reported as `xfailed` (see [Bugs found](#bugs-found)).
